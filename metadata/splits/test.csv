@@ -1,0 +1,208 @@
+image_path,label,class_name
+../data/leaves/raw/Mint Leaf/image_0742.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1310.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0449.jpg,1,Curry Leaf
+../data/leaves/raw/Neem Leaf/image_1139.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0268.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0761.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1195.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0794.jpg,3,Mint Leaf
+../data/leaves/raw/Neem Leaf/image_0998.jpg,4,Neem Leaf
+../data/leaves/raw/Rubble Leaf/image_1224.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0349.jpg,1,Curry Leaf
+../data/leaves/raw/Arjun Leaf/image_0001.jpg,0,Arjun Leaf
+../data/leaves/raw/Arjun Leaf/image_0149.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0313.jpg,1,Curry Leaf
+../data/leaves/raw/Arjun Leaf/image_0210.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_0974.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0325.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0700.jpg,3,Mint Leaf
+../data/leaves/raw/Arjun Leaf/image_0160.jpg,0,Arjun Leaf
+../data/leaves/raw/Arjun Leaf/image_0014.jpg,0,Arjun Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0677.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Mint Leaf/image_0886.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0528.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Rubble Leaf/image_1263.jpg,5,Rubble Leaf
+../data/leaves/raw/Neem Leaf/image_1040.jpg,4,Neem Leaf
+../data/leaves/raw/Arjun Leaf/image_0157.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0456.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1286.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0712.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0524.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0222.jpg,0,Arjun Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0526.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_0983.jpg,4,Neem Leaf
+../data/leaves/raw/Neem Leaf/image_0959.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0380.jpg,1,Curry Leaf
+../data/leaves/raw/Arjun Leaf/image_0102.jpg,0,Arjun Leaf
+../data/leaves/raw/Mint Leaf/image_0883.jpg,3,Mint Leaf
+../data/leaves/raw/Curry Leaf/image_0333.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0838.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1230.jpg,5,Rubble Leaf
+../data/leaves/raw/Neem Leaf/image_1146.jpg,4,Neem Leaf
+../data/leaves/raw/Neem Leaf/image_1103.jpg,4,Neem Leaf
+../data/leaves/raw/Neem Leaf/image_1058.jpg,4,Neem Leaf
+../data/leaves/raw/Mint Leaf/image_0835.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1313.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0455.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0822.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1326.jpg,5,Rubble Leaf
+../data/leaves/raw/Arjun Leaf/image_0107.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1056.jpg,4,Neem Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0625.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Mint Leaf/image_0913.jpg,3,Mint Leaf
+../data/leaves/raw/Arjun Leaf/image_0166.jpg,0,Arjun Leaf
+../data/leaves/raw/Rubble Leaf/image_1356.jpg,5,Rubble Leaf
+../data/leaves/raw/Rubble Leaf/image_1174.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0360.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1212.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0319.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1368.jpg,5,Rubble Leaf
+../data/leaves/raw/Rubble Leaf/image_1379.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0735.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0641.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_0963.jpg,4,Neem Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0620.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0503.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_1115.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0438.jpg,1,Curry Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0583.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Rubble Leaf/image_1351.jpg,5,Rubble Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0539.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Mint Leaf/image_0772.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1233.jpg,5,Rubble Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0603.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0054.jpg,0,Arjun Leaf
+../data/leaves/raw/Arjun Leaf/image_0050.jpg,0,Arjun Leaf
+../data/leaves/raw/Rubble Leaf/image_1198.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0388.jpg,1,Curry Leaf
+../data/leaves/raw/Arjun Leaf/image_0083.jpg,0,Arjun Leaf
+../data/leaves/raw/Rubble Leaf/image_1235.jpg,5,Rubble Leaf
+../data/leaves/raw/Rubble Leaf/image_1239.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0429.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0754.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0533.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0613.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0219.jpg,0,Arjun Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0681.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0672.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Rubble Leaf/image_1220.jpg,5,Rubble Leaf
+../data/leaves/raw/Curry Leaf/image_0447.jpg,1,Curry Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0663.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0091.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0250.jpg,1,Curry Leaf
+../data/leaves/raw/Neem Leaf/image_0966.jpg,4,Neem Leaf
+../data/leaves/raw/Mint Leaf/image_0881.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0686.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0471.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_1069.jpg,4,Neem Leaf
+../data/leaves/raw/Arjun Leaf/image_0129.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0458.jpg,1,Curry Leaf
+../data/leaves/raw/Arjun Leaf/image_0201.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1071.jpg,4,Neem Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0587.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0679.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Mint Leaf/image_0693.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0656.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Rubble Leaf/image_1364.jpg,5,Rubble Leaf
+../data/leaves/raw/Arjun Leaf/image_0008.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0231.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1254.jpg,5,Rubble Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0469.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Curry Leaf/image_0271.jpg,1,Curry Leaf
+../data/leaves/raw/Arjun Leaf/image_0052.jpg,0,Arjun Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0669.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0212.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1053.jpg,4,Neem Leaf
+../data/leaves/raw/Mint Leaf/image_0854.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0493.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0057.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0397.jpg,1,Curry Leaf
+../data/leaves/raw/Neem Leaf/image_0981.jpg,4,Neem Leaf
+../data/leaves/raw/Arjun Leaf/image_0021.jpg,0,Arjun Leaf
+../data/leaves/raw/Mint Leaf/image_0722.jpg,3,Mint Leaf
+../data/leaves/raw/Mint Leaf/image_0774.jpg,3,Mint Leaf
+../data/leaves/raw/Arjun Leaf/image_0099.jpg,0,Arjun Leaf
+../data/leaves/raw/Mint Leaf/image_0752.jpg,3,Mint Leaf
+../data/leaves/raw/Mint Leaf/image_0694.jpg,3,Mint Leaf
+../data/leaves/raw/Mint Leaf/image_0740.jpg,3,Mint Leaf
+../data/leaves/raw/Arjun Leaf/image_0037.jpg,0,Arjun Leaf
+../data/leaves/raw/Rubble Leaf/image_1353.jpg,5,Rubble Leaf
+../data/leaves/raw/Arjun Leaf/image_0092.jpg,0,Arjun Leaf
+../data/leaves/raw/Rubble Leaf/image_1327.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0723.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0638.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Curry Leaf/image_0238.jpg,1,Curry Leaf
+../data/leaves/raw/Curry Leaf/image_0297.jpg,1,Curry Leaf
+../data/leaves/raw/Curry Leaf/image_0459.jpg,1,Curry Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0559.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0087.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0328.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0745.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1369.jpg,5,Rubble Leaf
+../data/leaves/raw/Rubble Leaf/image_1250.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0909.jpg,3,Mint Leaf
+../data/leaves/raw/Arjun Leaf/image_0151.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1073.jpg,4,Neem Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0482.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0013.jpg,0,Arjun Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0488.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Arjun Leaf/image_0131.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_0940.jpg,4,Neem Leaf
+../data/leaves/raw/Arjun Leaf/image_0072.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1130.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0339.jpg,1,Curry Leaf
+../data/leaves/raw/Neem Leaf/image_1055.jpg,4,Neem Leaf
+../data/leaves/raw/Rubble Leaf/image_1324.jpg,5,Rubble Leaf
+../data/leaves/raw/Neem Leaf/image_0978.jpg,4,Neem Leaf
+../data/leaves/raw/Arjun Leaf/image_0208.jpg,0,Arjun Leaf
+../data/leaves/raw/Curry Leaf/image_0262.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1303.jpg,5,Rubble Leaf
+../data/leaves/raw/Neem Leaf/image_0996.jpg,4,Neem Leaf
+../data/leaves/raw/Arjun Leaf/image_0203.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1052.jpg,4,Neem Leaf
+../data/leaves/raw/Mint Leaf/image_0917.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0544.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_1117.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0341.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1204.jpg,5,Rubble Leaf
+../data/leaves/raw/Neem Leaf/image_1059.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0392.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1279.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0901.jpg,3,Mint Leaf
+../data/leaves/raw/Mint Leaf/image_0880.jpg,3,Mint Leaf
+../data/leaves/raw/Neem Leaf/image_0938.jpg,4,Neem Leaf
+../data/leaves/raw/Neem Leaf/image_1031.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0311.jpg,1,Curry Leaf
+../data/leaves/raw/Neem Leaf/image_0987.jpg,4,Neem Leaf
+../data/leaves/raw/Mint Leaf/image_0724.jpg,3,Mint Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0639.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Mint Leaf/image_0850.jpg,3,Mint Leaf
+../data/leaves/raw/Arjun Leaf/image_0188.jpg,0,Arjun Leaf
+../data/leaves/raw/Rubble Leaf/image_1253.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0715.jpg,3,Mint Leaf
+../data/leaves/raw/Mint Leaf/image_0719.jpg,3,Mint Leaf
+../data/leaves/raw/Curry Leaf/image_0304.jpg,1,Curry Leaf
+../data/leaves/raw/Neem Leaf/image_1028.jpg,4,Neem Leaf
+../data/leaves/raw/Curry Leaf/image_0289.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1297.jpg,5,Rubble Leaf
+../data/leaves/raw/Neem Leaf/image_1037.jpg,4,Neem Leaf
+../data/leaves/raw/Neem Leaf/image_1113.jpg,4,Neem Leaf
+../data/leaves/raw/Mint Leaf/image_0775.jpg,3,Mint Leaf
+../data/leaves/raw/Curry Leaf/image_0342.jpg,1,Curry Leaf
+../data/leaves/raw/Rubble Leaf/image_1375.jpg,5,Rubble Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0611.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0543.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_1118.jpg,4,Neem Leaf
+../data/leaves/raw/Rubble Leaf/image_1370.jpg,5,Rubble Leaf
+../data/leaves/raw/Mint Leaf/image_0807.jpg,3,Mint Leaf
+../data/leaves/raw/Rubble Leaf/image_1202.jpg,5,Rubble Leaf
+../data/leaves/raw/Arjun Leaf/image_0191.jpg,0,Arjun Leaf
+../data/leaves/raw/Neem Leaf/image_1080.jpg,4,Neem Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0635.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Curry Leaf/image_0381.jpg,1,Curry Leaf
+../data/leaves/raw/Mint Leaf/image_0736.jpg,3,Mint Leaf
+../data/leaves/raw/Curry Leaf/image_0358.jpg,1,Curry Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0589.jpg,2,Marsh Pennywort Leaf
+../data/leaves/raw/Neem Leaf/image_1050.jpg,4,Neem Leaf
+../data/leaves/raw/Marsh Pennywort Leaf/image_0665.jpg,2,Marsh Pennywort Leaf
