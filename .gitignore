@@ -14,8 +14,3 @@ env/
 # Data
 data/
 
-# Model checkpoints
-models/
-*.pth
-*.pt
-*.ckpt

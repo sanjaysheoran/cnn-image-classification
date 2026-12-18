@@ -1,0 +1,4 @@
+Model,Parameters,Best Validation Macro F1,Best Epoch,Training Time (sec),Checkpoint
+SimpleCNN,356294,0.9566200411682381,13,61.44078866671771,models/experiments/simplecnn_best.pth
+DeeperCNN,913606,0.9562760423829619,7,64.27440624963492,models/experiments/deepercnn_best.pth
+WiderCNN,896006,0.9512074027626106,13,78.9596600830555,models/experiments/widercnn_best.pth

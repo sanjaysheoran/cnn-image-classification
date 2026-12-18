@@ -1,0 +1,4 @@
+Experiment,Best Validation Macro F1,Best Epoch,Training Time (sec),Checkpoint
+Baseline,0.9708683473389356,8,75.8461677506566,models/experiments/augmentation/baseline_best.pth
+Moderate,0.9658552865885767,6,78.11483854148537,models/experiments/augmentation/moderate_best.pth
+Strong,0.945587276006293,9,83.3555769175291,models/experiments/augmentation/strong_best.pth
